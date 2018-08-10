@@ -1,0 +1,1 @@
+Here will be added a wiki for the plugin soon!
